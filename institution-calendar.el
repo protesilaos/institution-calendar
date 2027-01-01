@@ -1,6 +1,6 @@
 ;;; institution-calendar.el --- Show term week numbers in the `calendar' buffer for different institutions -*- lexical-binding: t -*-
 
-;; Copyright (C) 2026  Protesilaos
+;; Copyright (C) 2026-2027  Protesilaos
 
 ;; Author: Protesilaos <info@protesilaos.com>
 ;; Maintainer: Protesilaos <info@protesilaos.com>

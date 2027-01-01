@@ -47,7 +47,7 @@ Current development target is {{{development-version}}}.
 :COPYING: t
 :END:
 
-Copyright (C) 2026  Protesilaos
+Copyright (C) 2026-2027  Protesilaos
 
 #+begin_quote
 Permission is granted to copy, distribute and/or modify this document
